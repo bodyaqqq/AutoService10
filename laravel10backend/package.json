@@ -1,0 +1,19 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "npx vite --host 0.0.0.0",
+        "build": "npx vite build"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^4.5.2",
+        "axios": "^1.15.0",
+        "laravel-vite-plugin": "^0.8.0",
+        "vite": "^4.5.0"
+    },
+    "dependencies": {
+        "bootstrap": "^5.3.8",
+        "vue": "^3.5.32",
+        "vue-router": "^4.6.4"
+    }
+}

@@ -1,0 +1,48 @@
+cat > .gitignore << 'EOF'
+# Laravel backend
+/laravel10backend/vendor/
+/laravel10backend/node_modules/
+/laravel10backend/.env
+/laravel10backend/.env.backup
+/laravel10backend/.env.example
+/laravel10backend/storage/*.key
+/laravel10backend/storage/framework/cache/
+/laravel10backend/storage/framework/sessions/
+/laravel10backend/storage/framework/testing/
+/laravel10backend/storage/framework/views/
+/laravel10backend/storage/logs/
+/laravel10backend/public/storage/
+/laravel10backend/.phpunit.cache/
+/laravel10backend/.phpunit.result.cache
+/laravel10backend/Homestead.json
+/laravel10backend/Homestead.yaml
+/laravel10backend/.vagrant/
+/laravel10backend/.idea/
+/laravel10backend/.vscode/
+/laravel10backend/*.log
+/laravel10backend/Thumbs.db
+
+# Vue CLI frontend
+/autoservice10frontend/node_modules/
+/autoservice10frontend/dist/
+/autoservice10frontend/.env
+/autoservice10frontend/.env.local
+/autoservice10frontend/.env.*.local
+/autoservice10frontend/npm-debug.log*
+/autoservice10frontend/yarn-debug.log*
+/autoservice10frontend/yarn-error.log*
+/autoservice10frontend/.DS_Store
+/autoservice10frontend/.idea/
+/autoservice10frontend/.vscode/
+/autoservice10frontend/*.log
+
+# Общие
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.sql
+*.sqlite
+*.sqlite-journal
+Thumbs.db
+EOF
